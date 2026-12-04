@@ -1,0 +1,11 @@
+# Archivos sensibles
+.env
+
+# Registros de auditoria
+*.log
+
+# Archivos de respaldo
+Respaldos/
+
+# Archivos temporales de Python
+__pycache__/
